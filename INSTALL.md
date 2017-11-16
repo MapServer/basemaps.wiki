@@ -46,7 +46,7 @@ $ sudo -u postgres psql -d osm -c "GRANT ALL ON ALL TABLES IN SCHEMA public TO \
 ```
 * Get the following layer https://github.com/datadesk/osm-la-streets/tree/master/la-streets/layers/processed_p in `basemaps/data/`
 * Get the following layer land_polygon http://openstreetmapdata.com/data/land-polygons in `basemaps/data/`
-
+* Get the following layer simplified_land_polygon http://data.openstreetmapdata.com/simplified-land-polygons-complete-3857.zip in `basemaps/data/`
 ## Project
 Project source: https://github.com/mapserver/basemaps
 
