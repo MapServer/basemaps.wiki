@@ -54,12 +54,18 @@ Project source: https://github.com/mapserver/basemaps
 $ cd  /var/www/somewhere/
 $ git clone git@github.com:mapserver/basemaps.git
 $ cd basemaps
+```
+Create your own custom makefile
+```
 $ vim aname.mk (edit the following file with custom variable):
 
-include Makefile
 OSM_SRID = 2154
 OSM_DB_CONNECTION = host=localhost dbname=osm user=www-data password=www-data port=5432
 
+include Makefile
+```
+Build the mapfile
+```
 $ make -f aname.mk
 
 $ vim osm.conf
