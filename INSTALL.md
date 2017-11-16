@@ -38,14 +38,14 @@ poitou-charentes-latest.osm.pbf
 $ source venv/bin/activate
 $ imposm -m /path/to/basemaps/imposm-mapping.py --read poitou-charentes-latest.osm.pbf 
 $ imposm -m /path/to/basemaps/imposm-mapping.py --read --merge-cache centre-latest.osm.pbf 
-$ imposm -m /path/to/basemaps/imposm-mapping.py --write -d osm --connection postgis://c2c:camp2camp@localhost/osm --proj EPSG:2154
-$ imposm -m /path/to/basemaps/imposm-mapping.py --optimize --connection postgis://c2c:camp2camp@localhost/osm
+$ imposm -m /path/to/basemaps/imposm-mapping.py --write -d osm --connection postgis://www-data:www-data@localhost/osm --proj EPSG:2154
+$ imposm -m /path/to/basemaps/imposm-mapping.py --optimize --connection postgis://www-data:www-data@localhost/osm
 # Following command is probably not useful
 $ sudo -u postgres psql -d osm -c "CREATE VIEW osm_new_waterways_gen1 AS SELECT * FROM osm_new_waterways;CREATE VIEW osm_new_waterways_gen0 AS SELECT * FROM osm_new_waterways;"
 $ sudo -u postgres psql -d osm -c "GRANT ALL ON ALL TABLES IN SCHEMA public TO \"www-data\";"
 ```
-* Get the following layer https://github.com/datadesk/osm-la-streets/tree/master/la-streets/layers/processed_p dans `basemaps/data/`
-* Get the following layer land_polygon http://openstreetmapdata.com/data/land-polygons dans `basemaps/data/`
+* Get the following layer https://github.com/datadesk/osm-la-streets/tree/master/la-streets/layers/processed_p in `basemaps/data/`
+* Get the following layer land_polygon http://openstreetmapdata.com/data/land-polygons in `basemaps/data/`
 
 ## Project
 Project source: https://github.com/mapserver/basemaps
