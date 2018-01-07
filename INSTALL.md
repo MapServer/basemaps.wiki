@@ -1,4 +1,4 @@
-DON'T change ANYTHING here as this page will be included into the MapServer Documentation.
+**DON'T change ANYTHING here as this page will be included into the MapServer Documentation.**
 
 # Install
 
