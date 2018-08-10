@@ -1,5 +1,17 @@
 **DON'T change ANYTHING here as this page will be included into the MapServer Documentation.**
 
+see https://mapserver.org/basemaps/
+
+
+
+
+
+
+
+
+
+
+
 # Install
 
 ## Data
