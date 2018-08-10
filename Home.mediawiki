@@ -1,6 +1,3 @@
 Welcome to the mapserver/basemaps wiki!
 
-Useful docs:
-
-* [[Tweaking Map Styles]]
-* [[INSTALL]]
+Useful docs: https://mapserver.org/basemaps/
