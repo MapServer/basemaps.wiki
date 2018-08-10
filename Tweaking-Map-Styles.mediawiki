@@ -1,3 +1,6 @@
+Please see https://mapserver.org/basemaps/
+
+
 = Introduction =
 
 This page contains information about the way to tweak map styles using the mapserver/basemaps project.
